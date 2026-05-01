@@ -1,0 +1,104 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.line-result {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 5px solid #3498db;
+    background: #f9f9f9;
+}
+
+.line-text {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.vazn-display {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.syllable-box {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.weight-short {
+    background-color: #2ecc71;
+}
+
+.weight-long {
+    background-color: #e67e22;
+}
+
+.weight-dropped {
+    background-color: #3498db;
+}
+
+.beher-name {
+    font-size: 16px;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.beher-unknown {
+    font-size: 16px;
+    color: #e74c3c;
+}
+
+.legend {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.legend h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
