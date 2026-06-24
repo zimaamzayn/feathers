@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekhta Beher Scanner (Devanagari)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rekhta Beher Scanner</h1>
+        <p>Enter your verse in Devanagari script below:</p>
+
+        <textarea id="verseInput" placeholder="जैसे: दिल-ए-नादाँ तुझे हुआ क्या है" oninput="handleInput()"></textarea>
+
+        <div id="results">
+            <!-- Results will be injected here -->
+        </div>
+
+        <div class="legend">
+            <h3>Legend:</h3>
+            <span class="syllable-box weight-short">1</span> Short (Laghhu)
+            <span class="syllable-box weight-long">2</span> Long (Guru)
+            <span class="syllable-box weight-dropped">1</span> Matra Girna (2 treated as 1)
+        </div>
+    </div>
+
+    <script src="behers.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
